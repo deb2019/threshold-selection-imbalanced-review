@@ -1,0 +1,14 @@
+{
+  "dataset": "caravan",
+  "source": "analysis_datasets/Original/Original dataset/Insurance_CARAVAN/caravan-insurance-challenge.csv",
+  "split": "provided_test_inner_stratified",
+  "positive_definition": "CARAVAN=1",
+  "n": 9822,
+  "features": 85,
+  "n0": 9236,
+  "n1": 586,
+  "excluded_columns": [
+    "ORIGIN",
+    "CARAVAN"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "intrusion",
+  "source": "analysis_datasets/Original/Original dataset/Network Intrusion/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+  "split": "stratified_exploratory_flow_split",
+  "positive_definition": "any Web Attack vs BENIGN",
+  "n": 170366,
+  "features": 78,
+  "n0": 168186,
+  "n1": 2180,
+  "excluded_columns": [
+    "Label"
+  ]
+}

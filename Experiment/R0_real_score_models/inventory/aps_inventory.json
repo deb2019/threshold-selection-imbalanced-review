@@ -1,0 +1,13 @@
+{
+  "dataset": "aps",
+  "source": "analysis_datasets/Original/Original dataset/APS Failure/aps_failure_training_set.csv",
+  "split": "provided_test_inner_stratified",
+  "positive_definition": "class=pos",
+  "n": 76000,
+  "features": 170,
+  "n0": 74625,
+  "n1": 1375,
+  "excluded_columns": [
+    "class"
+  ]
+}

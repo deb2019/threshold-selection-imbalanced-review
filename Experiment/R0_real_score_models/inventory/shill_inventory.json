@@ -1,0 +1,16 @@
+{
+  "dataset": "shill",
+  "source": "analysis_datasets/Original/Original dataset/Shill Bidding/Shill Bidding Dataset.csv",
+  "split": "auction_group_60_20_20_approx",
+  "positive_definition": "Class=1",
+  "n": 6321,
+  "features": 9,
+  "n0": 5646,
+  "n1": 675,
+  "excluded_columns": [
+    "Record_ID",
+    "Auction_ID",
+    "Bidder_ID",
+    "Class"
+  ]
+}

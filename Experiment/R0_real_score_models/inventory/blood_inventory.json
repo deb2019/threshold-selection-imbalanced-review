@@ -1,0 +1,13 @@
+{
+  "dataset": "blood",
+  "source": "analysis_datasets/Original/Original dataset/Blood Transfusion/transfusion.data",
+  "split": "stratified_60_20_20",
+  "positive_definition": "donation=1",
+  "n": 748,
+  "features": 4,
+  "n0": 570,
+  "n1": 178,
+  "excluded_columns": [
+    "whether he/she donated blood in March 2007"
+  ]
+}

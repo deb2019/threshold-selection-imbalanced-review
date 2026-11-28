@@ -1,0 +1,25 @@
+{
+  "dataset": "beth",
+  "source": "analysis_datasets/Two_Original_Data/Two_Original_Data/Anomaly Detection/labelled_training_data.csv",
+  "split": "provided_train_validation_test_shift_case",
+  "positive_definition": "sus=1; never relabel by test majority",
+  "n": 1141078,
+  "features": 3,
+  "n0": 967564,
+  "n1": 173514,
+  "excluded_columns": [
+    "timestamp",
+    "processId",
+    "threadId",
+    "parentProcessId",
+    "userId",
+    "mountNamespace",
+    "processName",
+    "hostName",
+    "eventName",
+    "stackAddresses",
+    "args",
+    "sus",
+    "evil"
+  ]
+}

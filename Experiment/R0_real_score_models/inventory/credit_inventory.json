@@ -1,0 +1,14 @@
+{
+  "dataset": "credit",
+  "source": "analysis_datasets/Original/Original dataset/Credit Card Fraud Data/creditcard.csv",
+  "split": "chronological_60_20_20",
+  "positive_definition": "Class=1",
+  "n": 284807,
+  "features": 29,
+  "n0": 284315,
+  "n1": 492,
+  "excluded_columns": [
+    "Time",
+    "Class"
+  ]
+}

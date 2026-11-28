@@ -1,0 +1,20 @@
+{
+  "dataset": "cervical",
+  "source": "analysis_datasets/Original/Original dataset/Cervical Cancer/risk_factors_cervical_cancer.csv",
+  "split": "stratified_60_20_20",
+  "positive_definition": "Biopsy=1",
+  "n": 858,
+  "features": 28,
+  "n0": 803,
+  "n1": 55,
+  "excluded_columns": [
+    "Dx:Cancer",
+    "Dx:CIN",
+    "Dx:HPV",
+    "Dx",
+    "Hinselmann",
+    "Schiller",
+    "Citology",
+    "Biopsy"
+  ]
+}

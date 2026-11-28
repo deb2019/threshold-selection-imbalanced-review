@@ -1,0 +1,13 @@
+{
+  "dataset": "shoppers",
+  "source": "analysis_datasets/Original/Original dataset/Online Shoppers/online_shoppers_intention.csv",
+  "split": "stratified_60_20_20",
+  "positive_definition": "Revenue=True",
+  "n": 12330,
+  "features": 17,
+  "n0": 10422,
+  "n1": 1908,
+  "excluded_columns": [
+    "Revenue"
+  ]
+}

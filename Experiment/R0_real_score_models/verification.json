@@ -1,0 +1,6 @@
+{
+  "policy_rows_verified": 720,
+  "score_to_metric_recomputation": "passed",
+  "threshold_reselection": "passed",
+  "partition_disjointness": "passed"
+}

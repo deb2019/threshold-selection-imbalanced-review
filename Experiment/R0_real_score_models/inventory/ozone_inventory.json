@@ -1,0 +1,14 @@
+{
+  "dataset": "ozone",
+  "source": "analysis_datasets/Original/Original dataset/Ozone Level Detection/ozone.csv",
+  "split": "chronological_60_20_20",
+  "positive_definition": "target=1",
+  "n": 2534,
+  "features": 72,
+  "n0": 2374,
+  "n1": 160,
+  "excluded_columns": [
+    "Date",
+    "target"
+  ]
+}

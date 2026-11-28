@@ -1,0 +1,30 @@
+{
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "arguments": {
+    "data_root": "analysis_datasets",
+    "out": "outputs/threshold_pilot_20261029/inventory",
+    "datasets": [
+      "blood",
+      "cervical",
+      "infrared",
+      "credit",
+      "shill",
+      "intrusion",
+      "ozone",
+      "aps",
+      "caravan",
+      "shoppers",
+      "airline",
+      "beth"
+    ],
+    "seeds": [
+      42,
+      137,
+      2026
+    ],
+    "trees": 100,
+    "inventory_only": true
+  }
+}

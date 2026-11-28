@@ -1,0 +1,13 @@
+{
+  "dataset": "infrared",
+  "source": "analysis_datasets/Original/Original dataset/Infrared Thermography/The Infrared Thermography Temperature.csv",
+  "split": "stratified_60_20_20",
+  "positive_definition": "aveOralF>=38; derived endpoint, oral measurement excluded",
+  "n": 1020,
+  "features": 33,
+  "n0": 988,
+  "n1": 32,
+  "excluded_columns": [
+    "aveOralF"
+  ]
+}

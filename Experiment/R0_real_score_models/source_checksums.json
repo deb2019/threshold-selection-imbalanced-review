@@ -1,0 +1,77 @@
+[
+  {
+    "file": "analysis_datasets/Original/Original dataset/Blood Transfusion/transfusion.data",
+    "bytes": 12843,
+    "sha256": "96c8e1091b9c037bcaf25a19b24b49d07771cd88689ffd273e056e9e8845ffe7"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Cervical Cancer/risk_factors_cervical_cancer.csv",
+    "bytes": 102059,
+    "sha256": "8df193ad5c9ff4288fb4c401eef70dcd2cbda404ce7f82ac74c68cfc960ab063"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Infrared Thermography/The Infrared Thermography Temperature.csv",
+    "bytes": 243963,
+    "sha256": "2fc4d1982827855c357d002eaa54bc13086d90701b4c68b049b9120aafb69981"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Credit Card Fraud Data/creditcard.csv",
+    "bytes": 150828752,
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Shill Bidding/Shill Bidding Dataset.csv",
+    "bytes": 550270,
+    "sha256": "f76ed5d0223a7f1a36a80bedcccc2beff080e27fd6873cab0ea74253730600db"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Network Intrusion/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "bytes": 52023263,
+    "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Ozone Level Detection/ozone.csv",
+    "bytes": 821206,
+    "sha256": "01f6006e4de4b8e7fec561b0cdf941a7c225b8be422550bd69273e9c06e21933"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/APS Failure/aps_failure_training_set.csv",
+    "bytes": 44669194,
+    "sha256": "bb484302e3a3a1c8ef5e1f0129c4dc7cbd58f350867f95b575461ca21ab6b9da"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Insurance_CARAVAN/caravan-insurance-challenge.csv",
+    "bytes": 1762896,
+    "sha256": "34abbf5d619e14ab01eb3d8c3c02cd936d4ba756ad999d32ccf149ffae258f3f"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/Online Shoppers/online_shoppers_intention.csv",
+    "bytes": 1072063,
+    "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9"
+  },
+  {
+    "file": "analysis_datasets/Two_Original_Data/Two_Original_Data/Airline Dataset/preprocessed_airline_dataset.csv",
+    "bytes": 1467775,
+    "sha256": "820f589772b7d34f242bb29b8416d07246413eb63ca32e95d7b7710b4cc39fe1"
+  },
+  {
+    "file": "analysis_datasets/Two_Original_Data/Two_Original_Data/Anomaly Detection/labelled_training_data.csv",
+    "bytes": 198111676,
+    "sha256": "52bcee4bc913680ec3500b9517429133ff7a0adacb68fb8457d67dc498a90654"
+  },
+  {
+    "file": "analysis_datasets/Original/Original dataset/APS Failure/aps_failure_test_set.csv",
+    "bytes": 11943558,
+    "sha256": "2cdf6f7661c7b4c63333c93cdec36a3a82350176b604a2312cf82799fb2712f3"
+  },
+  {
+    "file": "analysis_datasets/Two_Original_Data/Two_Original_Data/Anomaly Detection/labelled_validation_data.csv",
+    "bytes": 45417796,
+    "sha256": "5a08ec47060af1cb8bb24ba632b5db0c2b1ac783aedc72693247b87c1170192e"
+  },
+  {
+    "file": "analysis_datasets/Two_Original_Data/Two_Original_Data/Anomaly Detection/labelled_testing_data.csv",
+    "bytes": 57289002,
+    "sha256": "e56aad64df13b9dde7be2d333f1f6b7da7f41596cb9b4105deb0fd051900706b"
+  }
+]

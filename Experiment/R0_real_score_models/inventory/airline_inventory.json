@@ -1,0 +1,24 @@
+{
+  "dataset": "airline",
+  "source": "analysis_datasets/Two_Original_Data/Two_Original_Data/Airline Dataset/preprocessed_airline_dataset.csv",
+  "split": "stratified_60_20_20",
+  "positive_definition": "recommended=yes; observed post-review outcome, not prospective forecasting",
+  "n": 1324,
+  "features": 7,
+  "n0": 752,
+  "n1": 572,
+  "excluded_columns": [
+    "header",
+    "author",
+    "date",
+    "place",
+    "content",
+    "aircraft",
+    "traveller_type",
+    "seat_type",
+    "route",
+    "date_flown",
+    "recommended",
+    "trip_verified"
+  ]
+}
