@@ -1,0 +1,45 @@
+{
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "config": {
+    "geometries": [
+      "linear",
+      "bimodal"
+    ],
+    "separations": [
+      2.0,
+      4.0
+    ],
+    "ratios": [
+      5,
+      50,
+      200
+    ],
+    "train_sizes": [
+      1000,
+      5000
+    ],
+    "seeds": [
+      11,
+      29,
+      47,
+      71,
+      101
+    ],
+    "minority_counts": [
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "validation_draws": 10,
+    "reference_per_class": 5000,
+    "test_per_class": 5000,
+    "bootstrap_repeats": 11,
+    "trees": 100
+  },
+  "code_config_sha256": "15b34b7ec1b9230242381847e4f1bea65da2c6527317768d7c363563bd1d42c7"
+}

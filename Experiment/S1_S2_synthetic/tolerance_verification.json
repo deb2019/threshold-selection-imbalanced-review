@@ -1,0 +1,10 @@
+{
+  "source_sha256": "1b4a624bc3a19baac3ed75f6995d1b2f1db6498ef4c148facddc855faecc7eb3",
+  "selected_rows": 36000,
+  "cells": 144,
+  "settings": 9,
+  "new_model_fits": 0,
+  "baseline_002_90_recovered": true,
+  "criterion_monotonicity": "passed",
+  "analysis_status": "post-hoc sensitivity; original protocol unchanged"
+}

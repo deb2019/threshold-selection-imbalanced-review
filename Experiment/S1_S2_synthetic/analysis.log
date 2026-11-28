@@ -1,0 +1,45 @@
+{
+  "completed_cases": 120,
+  "base_fits": 720,
+  "calibration_fits": 40,
+  "core_and_noise_evaluations": 369120,
+  "shift_and_oracle_evaluations": 14520,
+  "unique_rows": true,
+  "finite_metrics": true,
+  "population_metric_recomputation": "passed",
+  "estimator_warning_fits": 0,
+  "independent_arithmetic_tests": 1018
+}
+model  val_positive  mean_f1  mean_gain  mean_reference_loss  success_fraction  harm_fraction
+   LR             5 0.357768   0.075503             0.045518          0.517778       0.138333
+   LR            10 0.374369   0.092104             0.028917          0.611667       0.095278
+   LR            20 0.385912   0.103647             0.017374          0.697222       0.054167
+   LR            50 0.394465   0.112200             0.008821          0.824722       0.014722
+   LR           100 0.398249   0.115984             0.005038          0.894722       0.003889
+   RF             5 0.521095   0.026233             0.056107          0.435278       0.309722
+   RF            10 0.544016   0.049154             0.033186          0.537222       0.229722
+   RF            20 0.559173   0.064310             0.018030          0.672778       0.131667
+   RF            50 0.569974   0.075111             0.007229          0.821389       0.051944
+   RF           100 0.573705   0.078843             0.003497          0.899444       0.024167
+model first_stably_passing_tested_count  size
+   LR                               5.0     6
+   LR                              20.0     1
+   LR                              50.0    15
+   LR                             100.0    23
+   LR                         not found    27
+   RF                              50.0    17
+   RF                             100.0    30
+   RF                         not found    25
+model  n_train  ir  plain_f1  weighted_minus_plain  ros_minus_plain
+   LR     1000   5  0.556417             -0.028997        -0.033735
+   LR     1000  50  0.410481             -0.080691        -0.080221
+   LR     1000 200  0.318401             -0.088435        -0.089723
+   LR     5000   5  0.525255             -0.001941        -0.002097
+   LR     5000  50  0.406486             -0.081204        -0.081980
+   LR     5000 200  0.302503             -0.055221        -0.055641
+   RF     1000   5  0.751298             -0.001862        -0.005506
+   RF     1000  50  0.551474             -0.060088        -0.081117
+   RF     1000 200  0.392585             -0.030633        -0.031493
+   RF     5000   5  0.757813             -0.002386        -0.004378
+   RF     5000  50  0.565112             -0.024459        -0.038924
+   RF     5000 200  0.454400             -0.071706        -0.100833

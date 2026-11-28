@@ -1,0 +1,12 @@
+{
+  "completed_cases": 120,
+  "base_fits": 720,
+  "calibration_fits": 40,
+  "core_and_noise_evaluations": 369120,
+  "shift_and_oracle_evaluations": 14520,
+  "unique_rows": true,
+  "finite_metrics": true,
+  "population_metric_recomputation": "passed",
+  "estimator_warning_fits": 0,
+  "independent_arithmetic_tests": 1018
+}
