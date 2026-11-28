@@ -1,0 +1,69 @@
+R2 shoppers_42 1000 10 done
+R2 shoppers_137 1000 10 done
+R2 shoppers_42 1000 50 done
+R2 shoppers_2026 1000 10 done
+R2 shoppers_137 1000 50 done
+R2 shoppers_137 1000 200 done
+R2 shoppers_42 1000 200 done
+R2 shoppers_2026 1000 50 done
+R2 shoppers_2026 1000 200 done
+R2 shoppers_137 5000 10 done
+R2 shoppers_2026 5000 10 done
+R2 shoppers_42 5000 10 done
+R2 shoppers_137 5000 50 done
+R2 shoppers_2026 5000 50 done
+R2 shoppers_42 5000 50 done
+R2 shoppers_137 5000 200 done
+R2 shoppers_2026 5000 200 done
+R2 shoppers_42 5000 200 done
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1714, in _get_list_axis
+    return self.obj._take_with_is_copy(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/generic.py", line 4153, in _take_with_is_copy
+    result = self.take(indices=indices, axis=axis)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/generic.py", line 4133, in take
+    new_data = self._mgr.take(
+               ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/internals/managers.py", line 891, in take
+    indexer = maybe_convert_indices(indexer, n, verify=verify)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexers/utils.py", line 282, in maybe_convert_indices
+    raise IndexError("indices are out-of-bounds")
+IndexError: indices are out-of-bounds
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/5086caf18644/outputs/real_threshold_extension/real_extension.py", line 121, in r2_case
+    prep=preprocessing(X);A=prep.fit_transform(X.iloc[ix]);C=prep.transform(X.iloc[ca]);V=prep.transform(X.iloc[va]);T=prep.transform(X.iloc[te])
+                                                                                                                                      ~~~~~~^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1191, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1743, in _getitem_axis
+    return self._get_list_axis(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1717, in _get_list_axis
+    raise IndexError("positional indexers are out-of-bounds") from err
+IndexError: positional indexers are out-of-bounds
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/5086caf18644/outputs/real_threshold_extension/real_extension.py", line 161, in <module>
+    for f in as_completed(jobs):print(f.result(),flush=True)
+                                      ^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+IndexError: positional indexers are out-of-bounds

@@ -1,0 +1,34 @@
+# Real-data threshold-category extension — 1 November 2026
+
+This execution protocol is fixed before extension results are examined. Earlier pilot results have already been seen: this is an exploratory extension, not an untouched confirmatory test. Keep all 12 original tasks and all outcomes in the full-category table. The scientific focus is threshold selection, not a new algorithm or named-method ranking.
+
+## R1: existing 216 trained score models
+Use original saved validation/test scores, splits and counts for 12 datasets ×3 seeds ×2 learners ×3 regimes. Preserve endpoints, exclusions and split rules in source_loader.py and the earlier pilot README. No fitting in R1. Policies: default0.5, exact F1/F2/BA tuning, prevalence heuristic, empirical cost10, analytical cost10 with effective-prior correction, empirical FPR<=0.05, generic bootstrap median of 11 thresholds. Costs are hypothetical FN=10,FP=1. Target prior in analytical rules is original training prevalence, never test prevalence. Weighted/ROS effective source prior=0.5 is an assumption-based correction, not guaranteed calibration. Exact empirical metric/cost policies use observed validation prevalence. Constraint has no population guarantee. All-positive/all-negative baselines accompany full results. No GHOST/OTLP/OECV/ABTC reproduction is claimed.
+
+APS/Shoppers/CARAVAN/Credit validation sensitivity: minority counts 5,10,20,50,100,200 when feasible, 30 deterministic without-replacement draws per split. Majority count is rounded to preserve original validation IR. Same subset for all models/regimes. Smaller subsets nested within each draw. No resampling of test data. Full-validation threshold is a finite-pool comparator containing the small subsets, NOT an independent reference or oracle.
+
+Shill uses complete validation auctions: random 10%,25%,50%,75% of available validation auction groups, 30 draws. Actual class counts vary. Do not label these as exact minority-count interventions. A subset with only one class is marked infeasible and retained in the skip log. Bootstrap for Shill samples complete auctions with replacement, rather than independent rows. Training/validation/test auction groups remain disjoint. Bidder overlap remains unresolved. Other bootstrap thresholds use class-stratified row resampling and remain generic sensitivity baselines.
+
+Natural small-data cases (Blood,Cervical,Infrared,Ozone) remain in the full-data table; do not invent 50/100 validation positives. Airline preprocessing history and concurrent ratings, exploratory Intrusion flow split, and BETH's supplied shift/majority-positive test remain explicit limitations. Do not pool them into a deployment-performance claim.
+
+Semi-synthetic noise: for the first five draws at minority counts 10 and50 in the four stratified-sensitivity datasets, swap floor(eta*k) positive labels and the same number of negative labels, eta=.1,.2. Class counts unchanged. This is validation-only injected corruption, not measured natural label noise. Run policies excluding bootstrap for this diagnostic. Training/test labels untouched.
+
+## R2: focused refits on APS and Shoppers
+For each existing seed split, reserve a stratified 20% of the original TRAIN partition as independent calibration data; use the remaining training pool for model fits. Preserve the earlier validation and test partitions. Training N=1000/5000, IR=10/50/200, positive count round(N/(IR+1)); all cells must be feasible before execution. IR10 (rather than synthetic IR5) permits N5000 using the available APS minority pool after calibration reservation. Do not fabricate unique minority records. Same sampled subset for LR/RF and all training regimes. Nested per-class permutations across N at fixed seed. Regimes plain/weighted/ROS; ROS only after training-only preprocessing. LR liblinear max_iter3000; RF100 trees minleaf2. No model hyperparameter search. Total 216 base fits and216 sigmoid calibration fits if all feasible.
+
+Fit calibration map (logistic regression on clipped raw score logits) on the reserved calibration set only, without using threshold validation or test labels. Evaluate raw and calibrated versions on identical validation/test observations. Calibrated versions have extra labels and are not a data-budget-matched superiority comparison. Analytical raw-score correction uses sampled source prior for plain and0.5 for weighted/ROS; calibrated version uses calibration prior. Desired target prior estimated from original development training labels. Report actual train/calibration/validation/test counts.
+
+Changing training IR while validation/test stay in their original distributions tests training sampling imbalance/mismatch; this is NOT the matched train/validation/test prevalence experiment from the synthetic study. Report separate results for N and IR, not a universal IR turning point.
+
+Prior sensitivity: on these same R2 scores, hypothesize target IR5/50/200 by weighting test class-conditional TPR/FPR. Compare source empirical-cost threshold, target-prior-weighted empirical cost, and Bayes cost with/without known-prior adjustment. Target priors are specified by the experiment, not estimated using test labels. No actual deployment shift or unknown-prior estimation is claimed. Apply the same target-prior change to validation class-conditional cost when selecting weighted thresholds. No need to create duplicate test examples.
+
+## Analysis and verification
+Report per-dataset outcomes, confusion counts, paired gains and threshold sensitivity. Validation subsamples overlap; 30 draws are not30 independent datasets. Seed repeats also share test partitions for provided/chronological splits. Do not run row-level significance tests. Keep adverse results. Describe dispersion rather than universal sample sufficiency. Test recall/FPR are coarse when positive/negative counts are small; report denominators and counts. Group/session dependence precludes assuming every row is an independent clinical/operational observation.
+
+Verify original-score alignment and original default/F1/BA metrics; check split disjointness; validate saved metrics from confusion rates/counts. Check R2 sampling/calibration disjointness. Keep seeds, inputs/checksums, subset indices and score outputs. No natural-overlap measurement or natural-noise estimate is claimed. Stop at this declared extension.
+
+## Run
+`python real_extension.py --stage r1 --scores /path/to/pilot/results --data-root /path/to/extracted_archives`
+`python real_extension.py --stage r2 --scores /path/to/pilot/results --data-root /path/to/extracted_archives --workers 4`
+`python summarise_real.py`
+Needs numpy,pandas,scipy,scikit-learn,matplotlib. Source data remain external user-provided archives; no external downloads are needed. Existing pilot score inputs are bundled for R1 reuse; the source-data root is required for Shill group labels and R2.

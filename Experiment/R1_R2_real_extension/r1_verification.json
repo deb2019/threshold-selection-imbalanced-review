@@ -1,0 +1,8 @@
+{
+  "original_metric_checks": 648,
+  "score_models": 216,
+  "full_rows": 2376,
+  "sensitivity_rows": 116640,
+  "noise_rows": 11520,
+  "skipped_rows": 0
+}

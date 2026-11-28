@@ -1,0 +1,41 @@
+{
+  "confusion_metric_rows": 139608,
+  "r2_score_confusion_checks": 3888,
+  "base_fits": 216,
+  "calibration_fits": 216,
+  "fit_warnings": 0,
+  "calibration_warnings": 0,
+  "original_checks": {
+    "original_metric_checks": 648,
+    "score_models": 216,
+    "full_rows": 2376,
+    "sensitivity_rows": 116640,
+    "noise_rows": 11520,
+    "skipped_rows": 0
+  },
+  "split_checks": "passed",
+  "source_checksums": "all 15 original files matched after restoring truncated APS training file from original archive"
+}
+policy     default  exact_f1  gain_f1  all_positive
+dataset                                            
+airline     0.8892    0.8903   0.0011        0.6016
+aps         0.7224    0.7796   0.0573        0.0458
+beth        0.3348    0.0335  -0.3013        0.9514
+blood       0.4321    0.4811   0.0490        0.3871
+caravan     0.1231    0.2006   0.0775        0.1123
+cervical    0.0904    0.1100   0.0196        0.1202
+credit      0.5327    0.7836   0.2509        0.0026
+infrared    0.7167    0.7330   0.0164        0.0571
+intrusion   0.8131    0.8999   0.0868        0.0253
+ozone       0.2648    0.3096   0.0447        0.0686
+shill       0.9365    0.9436   0.0071        0.1964
+shoppers    0.6047    0.6377   0.0330        0.2683
+regime  weighted_gain   ros_gain
+count       24.000000  24.000000
+mean        -0.009063  -0.014564
+std          0.048677   0.049072
+min         -0.144597  -0.135404
+25%         -0.042045  -0.031533
+50%          0.001802  -0.005963
+75%          0.025873   0.023825
+max          0.059288   0.057861

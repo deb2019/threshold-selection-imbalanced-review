@@ -1,0 +1,18 @@
+{
+  "confusion_metric_rows": 139608,
+  "r2_score_confusion_checks": 3888,
+  "base_fits": 216,
+  "calibration_fits": 216,
+  "fit_warnings": 0,
+  "calibration_warnings": 0,
+  "original_checks": {
+    "original_metric_checks": 648,
+    "score_models": 216,
+    "full_rows": 2376,
+    "sensitivity_rows": 116640,
+    "noise_rows": 11520,
+    "skipped_rows": 0
+  },
+  "split_checks": "passed",
+  "source_checksums": "all 15 original files matched after restoring truncated APS training file from original archive"
+}

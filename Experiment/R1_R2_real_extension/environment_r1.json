@@ -1,0 +1,13 @@
+{
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "arguments": {
+    "stage": "r1",
+    "scores": "outputs/threshold_pilot_20261029/results",
+    "data_root": "analysis_datasets",
+    "workers": "4"
+  },
+  "code_sha256": "69137a861f3502da693e4a49a134279a49b96c52395371ca5bd6ff18db5f698e"
+}
