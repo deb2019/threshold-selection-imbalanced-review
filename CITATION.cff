@@ -16,7 +16,7 @@ authors:
     given-names: Utpal
     affiliation: "Department of Computer and System Sciences, Visva-Bharati"
     orcid: "https://orcid.org/0000-0002-7057-2333"
-doi: "10.5281/zenodo.24288576"
+doi: "10.5281/zenodo.24631574"
 repository-code: "https://github.com/deb2019/threshold-selection-imbalanced-review"
 license: MIT
 version: "1.1.0"

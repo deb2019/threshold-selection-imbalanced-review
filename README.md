@@ -1,6 +1,6 @@
 # Threshold Selection for Imbalanced Binary Classification
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24288576.svg)](https://doi.org/10.5281/zenodo.24288576)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24631574.svg)](https://doi.org/10.5281/zenodo.24631574)
 
 Code, configuration and result records for the review article
 
@@ -110,7 +110,7 @@ The real-data experiments use publicly available datasets. Their sources, positi
 
 ## Citation
 
-If you use this code or the result records, please cite the article (see `CITATION.cff`). The archived release of this repository is available on Zenodo: [https://doi.org/10.5281/zenodo.24288576](https://doi.org/10.5281/zenodo.24288576).
+If you use this code or the result records, please cite the article (see `CITATION.cff`). The archived release of this repository is available on Zenodo: [https://doi.org/10.5281/zenodo.24631574](https://doi.org/10.5281/zenodo.24631574).
 
 ## License
 
