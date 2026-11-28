@@ -1,0 +1,10 @@
+{
+  "tasks": 59,
+  "split_runs": 177,
+  "base_fits": 1062,
+  "verified_score_confusion_rows": 11682,
+  "metric_recomputed_rows": 11682,
+  "roc_auc_ap_checks": 1062,
+  "warning_fits": 0,
+  "error_files": []
+}

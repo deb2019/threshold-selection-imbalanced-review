@@ -1,0 +1,59 @@
+d001 Android Malware Detection 28620 23708 4912
+d002 Classification of Malwares (CLaMP) 3032 2488 544
+d003 Dataset for Link Phishing Detection 10861 9716 1145
+d004 Healthcare Ransomware Dataset 5000 3852 1148
+d005 Malware Detection Dataset 5392 4867 525
+d006 Network Intrusion dataset(CIC-IDS- 2017) 29957 29539 418
+d007 Tabular dataset ready for malicious url detection 4206 3311 895
+d008 phiusiil+phishing+url+dataset 40000 36000 4000
+d009 rt-iot2022 5037 5000 37
+d010 CC App 1047 944 103
+d011 Credit Card Spending Habits in India 26052 23446 2606
+d012 Credit Cars approval 820 700 120
+d013 Credit card approval 2 36457 35841 616
+d014 Credit_c_appr 422 307 115
+d015 Insurance Claim Prediction 883 783 100
+d016 Insurance Claimed 1000 753 247
+d017 insurance+company+benchmark+coil+2000 9822 9236 586
+d018 Loan Dataset 598 187 411
+d019 Loan Default Prediction 4376 3423 953
+d020 Loan-Approval Dataset 4269 2656 1613
+d021 Loan-Approval-Prediction 614 422 192
+d022 CUSTOMER CHURN PREDICTION 7032 5163 1869
+d023 Customer_Churn_Analysisdata 3150 2655 495
+d024 bank+marketing 41188 39815 1373
+d025 iranian+churn+dataset 3150 2655 495
+d026 online+shoppers+purchasing+intention+dataset 12330 10422 1908
+d027 Airbnb for Boston with fraud detection 3585 2818 767
+d028 Bank Transaction Dataset for Fraud Detection 2512 2386 126
+d029 Credit Card Fraud 10359 10311 48
+d030 Credit Card Fraud Detection 284807 284315 492
+d031 Fraudulent Claim on Cars Physical Damage 17998 15182 2816
+d032 Healthcare Providers Data For Anomaly Detection 100000 99882 118
+d033 Insurance Fraud Detection 1000 686 314
+d034 Learning from Imbalanced Insurance Data 20632 17309 3323
+d035 Loan Application & Transaction Fraud Detection 50000 49516 484
+d036 Alzheimers 2149 1389 760
+d037 Breast Cancer Prediction 4024 3408 616
+d038 Diabetes Health Indicators Dataset_done 229474 194377 35097
+d039 Healthy Lifestyle 11544 9620 1924
+d040 Hospital Length of Stay Dataset Microsoft 100000 91435 8565
+d041 ICU Patient Outcome Prediction 3600 3097 503
+d042 NHS Admissions Data 2011 2020 8043 6702 1341
+d043 Ovarian Cancer 16000 12799 3201
+d044 Ovarian Cancer Risk and Progression Data 45000 40000 5000
+d045 Parkinson Disease (PD) Data Analysis 3564 3000 564
+d046 Stroke Risk 27056 24556 2500
+d047 Stunting Wasting Dataset 10000 7803 2197
+d048 Support Health Data for Death Prediction 9105 6745 2360
+d049 cardiotocography 2126 1655 471
+d050 hepatitis+c+virus+hcv+for+egyptian+patients 1385 1049 336
+d051 Anomaly detection in helicopter 161 99 62
+d052 High-Speed Train Bogie Vibration & Fault Diagnosis 1215 1000 215
+d053 ai4i+2020+predictive+maintenance+dataset 10000 9661 339
+d054 annealing 798 608 190
+d055 aps+failure+at+scania+trucks 30000 29500 500
+d056 climate+model+simulation+crashes 540 46 494
+d057 htru2 17898 16259 1639
+d058 ionosphere 351 225 126
+d059 mitbih_test.csv 21892 18118 3774

@@ -1,0 +1,710 @@
+[
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Android Malware Detection/AndroidAdware_Binary_Preprocessed_Final.csv",
+    "bytes": 40711176,
+    "sha256": "ef0b22b096e0ff2e7b2ba5b1d1d1cb90e34a819fff5ca48521d624dd2f19c518"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Android Malware Detection/Source.txt",
+    "bytes": 98,
+    "sha256": "48ca97af6aadb987ffbc12899d03078391fffcb8a63ee94eb9be8ed48cb55d2a"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Classification of Malwares (CLaMP)/ClaMP_Imbalanced.csv",
+    "bytes": 729006,
+    "sha256": "56467a4511ea66a0bd49c69ec876ced5599a81e48bbf99c6dd46a1ba1f0459ac"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Classification of Malwares (CLaMP)/Source.txt",
+    "bytes": 352,
+    "sha256": "d6b78b13abfdcc1a7c32432d05f59308dff651c25a9536709c40f4ce34f43cc5"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Dataset for Link Phishing Detection/pre_link_phishing_imb.csv",
+    "bytes": 18031322,
+    "sha256": "2e8bb4889edf013327bd52751e6a2d8f509256ac5258a32b086535443bdff386"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Dataset for Link Phishing Detection/Source.txt",
+    "bytes": 112,
+    "sha256": "61ca11c2165fe341029822ff7d31723ad1233694657be3911219d809e3d72313"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Healthcare Ransomware Dataset/pre_healthcare_ransomware.csv",
+    "bytes": 1471027,
+    "sha256": "0ad93610c3e926e9501b8506d48c46274b033f701101890eeba4f9d6590d176b"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Healthcare Ransomware Dataset/Source.txt",
+    "bytes": 116,
+    "sha256": "d9470abc27f2cce9eb65984486f863dfd6b3dee9af9ee5898320af41e531a2fc"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Malware Detection Dataset/AndroidMalware_Imbalanced.csv",
+    "bytes": 941674,
+    "sha256": "d6adfec38d83cdae8eb9b0fa28141e0bc26990a21a77eb85743fe6f99cc34915"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Malware Detection Dataset/Source.txt",
+    "bytes": 178,
+    "sha256": "c4fc3244f046737c2adb5e5e80a90072894e9b82eee375d1b689ef7c99dfcb85"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Network Intrusion dataset(CIC-IDS- 2017)/Cybersecurity_WebAttack_Preprocessed_30k.csv",
+    "bytes": 43003190,
+    "sha256": "a93ca2b9cf606fef61c326eda78f1a05c7686fdd6a3a559d34a6cfe1abfbf3bb"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Network Intrusion dataset(CIC-IDS- 2017)/Source.txt",
+    "bytes": 93,
+    "sha256": "e0ec900e3b380700e9e5e62639f30ed0d7231b65b8a740c689068722be0994f0"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/phiusiil+phishing+url+dataset/phishing_imbalanced_40k.csv",
+    "bytes": 40519991,
+    "sha256": "e087a7916af236b0663ce8273115c52b52ea807fa29c4f9ff73a2aa78e602bed"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/phiusiil+phishing+url+dataset/Source.txt",
+    "bytes": 228,
+    "sha256": "82f98643656f0dcf9f5b7462c80c82604bd0343a3dc29dfdc994c6f46e21d59d"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/rt-iot2022/rt_iot_binary_preprocessed_5037.csv",
+    "bytes": 7767957,
+    "sha256": "e6f9b2301025e1065ccb17da841cbefc0e45d7848927cca1d2746887847c33df"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/rt-iot2022/Source.txt",
+    "bytes": 191,
+    "sha256": "dee0474ff8e776bb7fec4213851c94d9217fe39929b8ee1611cda792d7158bb0"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Tabular dataset ready for malicious url detection/Phishing_Imb_Pre.csv",
+    "bytes": 4310213,
+    "sha256": "733e3d27ee4131585625636ca5c7ce78258952cbdab8600f9cea976144a1e7fa"
+  },
+  {
+    "archive": "Cyber-Security.rar",
+    "path": "final_datasets/Cyber-Security/Cyber-Security/Tabular dataset ready for malicious url detection/Source.txt",
+    "bytes": 131,
+    "sha256": "891f1a8ae40e83acce34b59a89b61409d2dce4caee1cc0c5a5ef81e803821535"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/CC App/Credit_data_cleaned_ML.csv",
+    "bytes": 46157,
+    "sha256": "15c448d42743dc7974f80d7c0d9f139ee255db28badf32aff948add120b0aa98"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/CC App/Source.txt",
+    "bytes": 19,
+    "sha256": "b8c680ebd6a8c24c15330efe89e713db8ada49cf86dd12c785f5ac67eb6384dc"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit card approval 2/Credit_preprocessed.csv",
+    "bytes": 7013125,
+    "sha256": "985f2540eecb165c792c75399c2c20e5abaa05a6f6dae810ca9330127f966de9"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit card approval 2/Source.txt",
+    "bytes": 126,
+    "sha256": "6f5e2ea5a7127342c24dd07d0cf5db6a34e281afa5ca8c1601d9a2b46178411c"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit Card Spending Habits in India/pre_credit_use.csv",
+    "bytes": 1026745,
+    "sha256": "5d933eda3d98b8ae28cf430daf5f3e869ccc2adb860e77369f1a174e8f2aa7d6"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit Card Spending Habits in India/Source.txt",
+    "bytes": 121,
+    "sha256": "e75070da891ac0302fe157426e3838ad245d3335ccdc83e0d910a4fbc0c77c7d"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit Cars approval/German_preproces.csv",
+    "bytes": 182473,
+    "sha256": "f23f64e26a2111661bb21f5598d5c7d7b753402db947559cb168e2cd1289bf91"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit Cars approval/Source.txt",
+    "bytes": 96,
+    "sha256": "36c01aaf12109884af6c18c24580456a0973996d7d41dd0439e1f88f72735e53"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit_c_appr/cc_app_imb.csv",
+    "bytes": 109801,
+    "sha256": "f69e86ae696ec3d58f088d1c7718ee0f5f0a608aa4cf04453dcde2dea8407c4f"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Credit Card/Credit_c_appr/Source.txt",
+    "bytes": 145,
+    "sha256": "d9372efd21c4f82a041ea24ab09c6e7aa4764c655c54f9fe14553cde5a1d6d7a"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Insurance/Insurance Claim Prediction/pre_IMB_Insu.csv",
+    "bytes": 123001,
+    "sha256": "915614eeaff48c59d18e7a33e81aff97063fb79832704530b9559eb5b5127ec1"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Insurance/Insurance Claim Prediction/Source.txt",
+    "bytes": 114,
+    "sha256": "98d1dd7870fe9b7882c7d3f2b6d0f4f1347cb9dc6723a044c8648c64c6d0eae9"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Insurance/Insurance Claimed/pre_ins_fraud.csv",
+    "bytes": 647842,
+    "sha256": "9b560cf7b5cfba6e5e9f1baa4a4930224d724fef9c74fead60f596d4469149cb"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Insurance/Insurance Claimed/Source.txt",
+    "bytes": 83,
+    "sha256": "5b52aacf91b1762378d556cb75e0d3b5c30a27dc7a0c9f9355b4d6d4faf30a5e"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Insurance/insurance+company+benchmark+coil+2000/caravan_preprocessed.csv",
+    "bytes": 16857679,
+    "sha256": "3f17b45bd9b1831c03317d4b9cfd28d66ff66a9dabbb9be81ab57771b247bf09"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Insurance/insurance+company+benchmark+coil+2000/Source.txt",
+    "bytes": 102,
+    "sha256": "48089b321a5520ced80265881c692e9a05212a28f10d4c3ae70fae054dfeaae6"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan Dataset/preprocessed_loan_approval.csv",
+    "bytes": 131124,
+    "sha256": "0b13352864c36f9911482d591dacd801befb8e88e4f75ca782cf885facf33638"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan Dataset/Source.txt",
+    "bytes": 107,
+    "sha256": "76891007c1201dbb9a9e511d1aae440a2f72125b5ed464198df03af1bfca273a"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan Default Prediction/preprocessed_loan.csv",
+    "bytes": 1055328,
+    "sha256": "83a0de52307ae29681edcf087a2558a44c673b59a230b785215b06ae8370390b"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan Default Prediction/Source.txt",
+    "bytes": 97,
+    "sha256": "aa5d65ac783a86f6fcb24b991c9ba3dd864e198ef6011e8598f1923d28830366"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan-Approval Dataset/ready_loan_data.csv",
+    "bytes": 925323,
+    "sha256": "ebbc76af990fbe7cc6d9badb20aa4619f9a58c0d32df8517ec668f78e5d8aab9"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan-Approval Dataset/Source.txt",
+    "bytes": 112,
+    "sha256": "71bb605aed1890a7989d0d1639b2ff3b852e16441dbdfacb1696c05ae0b25e07"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan-Approval-Prediction/pre_Loan_dataApp.csv",
+    "bytes": 69508,
+    "sha256": "b19d856664de277481c93ed9a4bae7a448ebbe994499bcf9da18aebb213c13f9"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Loan/Loan-Approval-Prediction/Source.txt",
+    "bytes": 113,
+    "sha256": "7ca1b048babd6ed6349f49db269114e17e9430ebc9ac794f90746e47d254d4d0"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/bank+marketing/pre_bank_marketing.csv",
+    "bytes": 7684905,
+    "sha256": "458128b53c801d6481e55a198dc60f5e48f04ffa0ae85cb70a26e42b649e49e0"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/bank+marketing/Source.txt",
+    "bytes": 83,
+    "sha256": "36581a95884255dd8fe2c4ffcecd440e60964a7e3f31ccb5869a1cb7feef4b3e"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/CUSTOMER CHURN PREDICTION/pre_telco_churn.csv",
+    "bytes": 4149998,
+    "sha256": "723368330c760b0ed0fcbfe5662cce6bdce9a1c6535113a7b44be223d6a54b40"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/CUSTOMER CHURN PREDICTION/Source.txt",
+    "bytes": 100,
+    "sha256": "2c3896211acd3d38d8ac676c100433a11eb8cf997fe579a25e64fb8081dc6483"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/Customer_Churn_Analysisdata/pre_customer_churn.csv",
+    "bytes": 4453074,
+    "sha256": "6082057efe990b30ef42e34ba94b66a355559e74062792a28d7e6c03261d6097"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/Customer_Churn_Analysisdata/Source.txt",
+    "bytes": 119,
+    "sha256": "5a992da280be2a00996d60e96d6dc308ae4a3bb2cb0550cd6c1891bd6f95bd2d"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/iranian+churn+dataset/customer_churn_preprocessed.csv",
+    "bytes": 820905,
+    "sha256": "f6afbb45f6b184582ba81baf951e4e76d8e476acc4895a49d253a3cfb67fc05f"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/iranian+churn+dataset/Source.txt",
+    "bytes": 84,
+    "sha256": "e719427cc154ff357a769e77eb5ec95ee09e6542677daf22c68f6bd61f49b3ba"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/online+shoppers+purchasing+intention+dataset/online_shoppers_preprocessed.csv",
+    "bytes": 4216263,
+    "sha256": "04e9d94095373a5a787d600b427ea53adf874fb01fa2f160dbd6fe4aa2dadd0d"
+  },
+  {
+    "archive": "Finance and Marketing.rar",
+    "path": "final_datasets/Finance and Marketing/Finance and Marketing/Marketing and Churn Prediction/online+shoppers+purchasing+intention+dataset/Source.txt",
+    "bytes": 110,
+    "sha256": "74e9d180b2729770d8b8b4cfd839e4ca84ee4b8a6859d5ecfad6b834643278c8"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Airbnb for Boston with fraud detection/preprocessed_airbnb_fraud.csv",
+    "bytes": 1428010,
+    "sha256": "5005b225dbe898dddbf4df8df2b2874079abfde0936c88b9d00e1df2056f6be3"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Airbnb for Boston with fraud detection/Source.txt",
+    "bytes": 106,
+    "sha256": "c1f5da96ae029cb038258afa71d428affb7152e15ed335589532aabef993c98f"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Bank Transaction Dataset for Fraud Detection/Bank_Transactions_Preprocessed.csv",
+    "bytes": 2684627,
+    "sha256": "535bcd7e5c5f4e6ad112990171fceee13ab09161422f94b2a88491d25545c2eb"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Bank Transaction Dataset for Fraud Detection/Source.txt",
+    "bytes": 196,
+    "sha256": "ae6949c171a96d091f109ed8cbcb40239c55b3ff46c4d2403155cf41dfc68c7d"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Credit Card Fraud/preprocessed_credit_fraud.csv",
+    "bytes": 263191036,
+    "sha256": "fe728587c9bf353950064016b64910b7684d347500cdb95a8dea2ed8127093ef"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Credit Card Fraud/Source.txt",
+    "bytes": 90,
+    "sha256": "c6216def8db6896424d454dae16b7d0bbb663d343d9be33a3acd86cfd250779b"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Credit Card Fraud Detection/CreditCard_Preprocessed.csv",
+    "bytes": 150817597,
+    "sha256": "61171795e96ec102e4876a6809da8181dffd6d0d80a3fcce14d86a75643698e5"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Credit Card Fraud Detection/Source.txt",
+    "bytes": 154,
+    "sha256": "57b433ba184e39e03fecb65f41f142833a65345d7a7ed592df8c6a3c9e62d4f2"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Fraudulent Claim on Cars Physical Damage/preprocessed_training_data.csv",
+    "bytes": 7782016,
+    "sha256": "43d014bd6b4ae63a67893858b8474057d526937d854c54f9f904ca182d7ce1a7"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Fraudulent Claim on Cars Physical Damage/Source.txt",
+    "bytes": 119,
+    "sha256": "48c14c92e698ee704bb54e5f0051be3b1a17c54ac65cc3d9bb8261048a8f0a5f"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Healthcare Providers Data For Anomaly Detection/Final_Healthcare.csv",
+    "bytes": 18124504,
+    "sha256": "6729bc1938f1191bb37d54505dc984c2b6a66305e4ea5bc204894a45a17b5eb7"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Healthcare Providers Data For Anomaly Detection/Source.txt",
+    "bytes": 187,
+    "sha256": "bbf86a4e3b413bec83c6fee7af50036007904ccd4f5c3183337385d8dc09ce29"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Insurance Fraud Detection/Preprocessed_Fraud_Insurance.csv",
+    "bytes": 2516778,
+    "sha256": "57952028fe34fec66f17cc053bdba183237f53dd84fca8aa4e4c45a69736c824"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Insurance Fraud Detection/Source.txt",
+    "bytes": 117,
+    "sha256": "877604ea8a8c9e2ab21a0686258eaf0ae6e555ec35843bb4fb362c41d051e575"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Learning from Imbalanced Insurance Data/preprocessed_insu_response.csv",
+    "bytes": 4087540,
+    "sha256": "430c37778048f65006e668a2b45a4e4e38bc82672d227c1cdac4cb75e027c0ab"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Learning from Imbalanced Insurance Data/Source.txt",
+    "bytes": 94,
+    "sha256": "2c425d0260df50f873a70067c4a08833a80949c385a148ba9673723544dad3b1"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Loan Application & Transaction Fraud Detection/Pre_Loan_Fraud_Dataset.csv",
+    "bytes": 7955465,
+    "sha256": "02c916cdf3bb9e0da471f6ca6be9ab470cefa5ca358090e52dec2e215adca3a2"
+  },
+  {
+    "archive": "Fraud Dectection(1).rar",
+    "path": "final_datasets/Fraud Dectection(1)/Fraud Dectection/Loan Application & Transaction Fraud Detection/Source.txt",
+    "bytes": 130,
+    "sha256": "d15a5898ece56cdeb523a34301754588b9f7a1aad94419151826b0bbe224a718"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Alzheimers/pre_alzheimers_disease.csv",
+    "bytes": 897727,
+    "sha256": "c89ebca49d3024eaf42ed8d9e8369cc740b155e20f31d046bd1901eade1c722c"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Alzheimers/Source.txt",
+    "bytes": 103,
+    "sha256": "10737dc1258a0b5eba4ad4b1f6e64e093c30fb27887d99a3b116fb7b83ba8315"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Breast Cancer Prediction/Breast_Cancer_Preprocessed.csv",
+    "bytes": 144618,
+    "sha256": "5bca543999c1ffb8932773c4e8b61a079faf4e67d4f4a5865841f2aff7510d43"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Breast Cancer Prediction/Source.txt",
+    "bytes": 100,
+    "sha256": "822075943cb97d4164959ea2e22f21c79a6dec86e236937b92bc59ccd9a3989e"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/cardiotocography/CTG_preprocessed_scaled.csv",
+    "bytes": 1677925,
+    "sha256": "5bbe0a8aff14fc466850321f61eb4a3996c01fdd7a4e8d6bb954a62a8a5f51fa"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/cardiotocography/Source.txt",
+    "bytes": 82,
+    "sha256": "f09879528bc5e91318b4aa894553cb32ac22156bac936719f65f208f0d7b16f1"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Diabetes Health Indicators Dataset_done/preprocessed_diabetes_data.csv",
+    "bytes": 25523378,
+    "sha256": "5706b3e271378dd0ee745a7d8e991d1f6aa78283bca12c1aea1b6c7dfa44f5a1"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Diabetes Health Indicators Dataset_done/Source.txt",
+    "bytes": 194,
+    "sha256": "f05c8d43213afbf5c5a62c20c4b69ab06268631cd123f90446d190e11b675b2e"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Healthy Lifestyle/Healthy_Lifestyle_Imbalanced.csv",
+    "bytes": 3267571,
+    "sha256": "2c33f0b8153376fee4e99631e4d0b6c63553f879e3f0ad1bd9d10979ad4d49d6"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Healthy Lifestyle/Source.txt",
+    "bytes": 372,
+    "sha256": "0129a5775001e61169dee766aafcc52dcaa0624c14f91bfc5ac4f1f6a4ae17f3"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/hepatitis+c+virus+hcv+for+egyptian+patients/HCV_data_imb.csv",
+    "bytes": 524154,
+    "sha256": "3402665a4683c885e9ca8844075168e08ff498c0d49a847666d198bd92ca73f2"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/hepatitis+c+virus+hcv+for+egyptian+patients/Source.txt",
+    "bytes": 218,
+    "sha256": "39203cb5ac22a7e4d899a3f88e2a3ce2f8a8538a580b3c5aecdc6e08f177e927"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Hospital Length of Stay Dataset Microsoft/LengthOfStay_Preprocessed.csv",
+    "bytes": 10071766,
+    "sha256": "0d03440d303bbe2b01aa5a98990af00bdf416b4817d08eaaf5f6028888e170fe"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Hospital Length of Stay Dataset Microsoft/Source.txt",
+    "bytes": 156,
+    "sha256": "b6ffff9d830b9268e5b6f4181ed646dc6693fdfec8679195da010f24e7e159e1"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/ICU Patient Outcome Prediction/ICU_Death_Prediction_Preprocessed.csv",
+    "bytes": 2139058,
+    "sha256": "12f3fd8b649aec752f21e76703ac242d877235c811380792d79a7867accd5fbf"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/ICU Patient Outcome Prediction/Source.txt",
+    "bytes": 227,
+    "sha256": "8d847b683afdc5aae4070a796b9d2d4144131a6fa1feda29c74663654172796d"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/NHS Admissions Data 2011 2020/imbalanced_nhs_dataset.csv",
+    "bytes": 1396999,
+    "sha256": "46b338c3345953bb3bef66b46166fa551e87590f60783d1687e81ff797688601"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/NHS Admissions Data 2011 2020/Source.txt",
+    "bytes": 115,
+    "sha256": "344e28d61736e6fe2b4ceb95ae5c7726f296615b3e674a1b83ecf23e18559cfe"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Ovarian Cancer/pre_ovarian_cancer_binary.csv",
+    "bytes": 10365642,
+    "sha256": "d46735e4e956a0801cd2921291b64a9f14bf9a515d31fbf56bfb3675cfc58b6c"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Ovarian Cancer/Source.txt",
+    "bytes": 127,
+    "sha256": "79dec8c37ffa40863b82e2a9583b8222e5a047b408c39816d2e5fad52d18d8fe"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Ovarian Cancer Risk and Progression Data/ovarian_dataset_smaller.csv",
+    "bytes": 16854305,
+    "sha256": "c562ce133623466d63c4ff76ec62f6c2718ac8ebe03aaea01fb6e192fa539b11"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Ovarian Cancer Risk and Progression Data/Source.txt",
+    "bytes": 327,
+    "sha256": "8910a4fb5cb5dc1f000d1b7b95c683ab09c697972d24893b80696f87657f81d0"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Parkinson Disease (PD) Data Analysis/parkinsons_highly_imbalanced.csv",
+    "bytes": 25113076,
+    "sha256": "d91d0a0e3d0d66b29350ceefe1e5f87b9fca2ef7ad960cd3ae3ea630ae15e177"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Parkinson Disease (PD) Data Analysis/Source.txt",
+    "bytes": 253,
+    "sha256": "a29f07172f639b2514d024dda286b01bb62e5dfb7c9e2bcdb5c700921c78cd2e"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Stroke Risk/pre_stroke_risk.csv",
+    "bytes": 5814754,
+    "sha256": "a5b831f0d76a57f71bd39e8b8bd62c9b2efb08b024770b7120711dc9c02c9a2c"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Stroke Risk/Source.txt",
+    "bytes": 105,
+    "sha256": "e5cb866e6bf6c3fc16580cbf23704272286d4074dc8d9b5a92b0679dcf93489d"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Stunting Wasting Dataset/preprocessed_stunting_sampled_10k.csv",
+    "bytes": 160316,
+    "sha256": "c0d69e3c82bced83478c8f4d2a1c67c337dbb810828c684a316dc3a353b4af74"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Stunting Wasting Dataset/Source.txt",
+    "bytes": 426,
+    "sha256": "e9dbdb80ad91e1f9c424eeb87527262a07aeda7acbd0dc341e0043092451341d"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Support Health Data for Death Prediction/Source.txt",
+    "bytes": 260,
+    "sha256": "50b16c6e0f33795f8018c63c979f999e258cacb38e4b2d1712f8a28b4858e842"
+  },
+  {
+    "archive": "Medical Data(1).rar",
+    "path": "final_datasets/Medical Data(1)/Medical Data/Support Health Data for Death Prediction/support2_preprocessed_binary.csv",
+    "bytes": 7616592,
+    "sha256": "2fccba7110f8a466cc6d437ca3279e21467453d6c39f6347afe2502f5e520e26"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/ai4i+2020+predictive+maintenance+dataset/ai4i2020_preprocessed.csv",
+    "bytes": 2256179,
+    "sha256": "f3e6c33367dfaf38f8d20fbce1df677c61316dcc1b491f57d7c30d27d9a35fa7"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/ai4i+2020+predictive+maintenance+dataset/Source.txt",
+    "bytes": 164,
+    "sha256": "2fdf207febb179be3e58f86b2b222aba2aee391571d3124753ba9b4c9b863232"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/annealing/Annealing_Binary_Preprocessed.csv",
+    "bytes": 238465,
+    "sha256": "bb1cfd5547d22498dd97ebeb06d36d04c43c54951aa4e304c9aa299e359e815d"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/annealing/Source.txt",
+    "bytes": 73,
+    "sha256": "747c0719c206dbfc5d562d1ba6aea7cdd60eb1a90e2a41378d62a99cce70dcb4"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/Anomaly detection in helicopter/Helicopter_Anomaly_dataset.csv",
+    "bytes": 48720528,
+    "sha256": "0db7b41c3106899ac2364eff030e2f1ff24431ffd694f2c1e7d0985c3657a85f"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/Anomaly detection in helicopter/Source.txt",
+    "bytes": 106,
+    "sha256": "70e78aa1c0eb1a08d3406be61325080a9a5dd83b76cec48f9e03b51be4f85f9c"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/aps+failure+at+scania+trucks/aps_failure_reduced_30k.csv",
+    "bytes": 32878776,
+    "sha256": "f996c940bb807bf7fd178f2319b322fc4e3ff411b0798e68b479b0c76bb2a68a"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/aps+failure+at+scania+trucks/Source.txt",
+    "bytes": 525,
+    "sha256": "408ff97140ffb824e3c2a07d3e9c7d4a01ed9155dc86bd5e624d05a3badd88cc"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/climate+model+simulation+crashes/pop_failures_binary_preprocessed.csv",
+    "bytes": 184244,
+    "sha256": "b06807dbfc3fd43ebffde14a791383152fe0dc81ca0873f86d53f9da89193f5a"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/climate+model+simulation+crashes/Source.txt",
+    "bytes": 292,
+    "sha256": "34c5b5e8ab9df005bd1e1adea69b03eece8afea8c62e0ecb59226790332c01ab"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/High-Speed Train Bogie Vibration & Fault Diagnosis/pre_train_fault.csv",
+    "bytes": 11543654,
+    "sha256": "2c2130d76f8117cabf774754034334b0366db3a92e75b7e622285a5f6a78c5d0"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/High-Speed Train Bogie Vibration & Fault Diagnosis/Source.txt",
+    "bytes": 130,
+    "sha256": "c2cf109f01fda44b0c3dd76cc264151bcce860a9b6b2cb1b33d9f6863646dd31"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/htru2/HTRU_2_preprocessed.csv",
+    "bytes": 2888780,
+    "sha256": "10b9bfd2d0b1bc6ee3f55498494800ab9a4dfb2359d73ad13a6186338681669e"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/htru2/Source.txt",
+    "bytes": 451,
+    "sha256": "2606a3ac4dd2bbe8da1aa5a82c42ee4373d137ef94267ae9e4a89e6c814868d7"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/ionosphere/ionosphere_preprocessed_corrected.csv",
+    "bytes": 230200,
+    "sha256": "2a2781b291ea072abbc6ff5098e342b817e8800e641a0088e9a2ca4006580fd6"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/ionosphere/Source.txt",
+    "bytes": 83,
+    "sha256": "50dfdd545f70718e3438e034c8d580ec9d2feca4d918b40fc3444714db681d84"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/mitbih_test.csv/MITBIH_ECG_Binary_Preprocessed.csv",
+    "bytes": 81747504,
+    "sha256": "56a411334a029ea30164961189793cd8e12cf2a813ec0f1737fe838b26a3d0e4"
+  },
+  {
+    "archive": "Predictive Maintenance.rar",
+    "path": "final_datasets/Predictive Maintenance/Predictive Maintenance/mitbih_test.csv/Source.txt",
+    "bytes": 412,
+    "sha256": "927a9051be1328bad9ddd8adb4fe1d9e724157da1c085f284310fc61bb7d54aa"
+  }
+]

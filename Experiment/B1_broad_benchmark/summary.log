@@ -1,0 +1,19 @@
+{
+  "tasks": 59,
+  "split_runs": 177,
+  "base_fits": 1062,
+  "verified_score_confusion_rows": 11682,
+  "metric_recomputed_rows": 11682,
+  "roc_auc_ap_checks": 1062,
+  "warning_fits": 0,
+  "error_files": []
+}
+                        tasks  default_f1  tuned_f1      gain  wins_over_002  losses_over_002
+domain                                                                                       
+Cyber-Security              9    0.695089  0.767916  0.072827              3                0
+Finance and Marketing      16    0.496519  0.595821  0.099302             11                1
+Fraud Dectection(1)         9    0.390896  0.566497  0.175601              8                0
+Medical Data(1)            15    0.497010  0.615132  0.118122             10                0
+Predictive Maintenance      8    0.678840  0.721932  0.043092              2                2
+mean {'default': 0.5369131056446147, 'exact_f1': 0.6411453930536543, 'tuning_gain': 0.1042322874090397}
+balancing [8, 11] [15, 13]
