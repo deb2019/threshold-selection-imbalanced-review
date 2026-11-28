@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Threshold Selection for Imbalanced Binary Classification: code and result records"
+type: software
+authors:
+  - family-names: Roy
+    given-names: Debashis
+    affiliation: "Department of Computer and System Sciences, Visva-Bharati"
+    orcid: "https://orcid.org/0000-0001-5708-4637"
+    email: debashisjcc@gmail.com
+  - family-names: Roy
+    given-names: Anandarup
+    affiliation: "Sarojini Naidu College for Women, Dum Dum, Kolkata"
+    orcid: "https://orcid.org/0000-0001-9084-3949"
+  - family-names: Roy
+    given-names: Utpal
+    affiliation: "Department of Computer and System Sciences, Visva-Bharati"
+    orcid: "https://orcid.org/0000-0002-7057-2333"
+doi: "10.5281/zenodo.24288576"
+repository-code: "https://github.com/deb2019/threshold-selection-imbalanced-review"
+license: MIT
+version: "1.1.0"
+keywords:
+  - imbalanced classification
+  - decision threshold
+  - threshold moving
+  - cost-sensitive learning
+  - probability calibration
+preferred-citation:
+  type: article
+  title: "Threshold Selection for Imbalanced Binary Classification: A Methodological Review with Synthetic and Real-Data Illustrations"
+  authors:
+    - family-names: Roy
+      given-names: Debashis
+      orcid: "https://orcid.org/0000-0001-5708-4637"
+    - family-names: Roy
+      given-names: Anandarup
+      orcid: "https://orcid.org/0000-0001-9084-3949"
+    - family-names: Roy
+      given-names: Utpal
+      orcid: "https://orcid.org/0000-0002-7057-2333"
+  year: 2026
+  status: submitted
