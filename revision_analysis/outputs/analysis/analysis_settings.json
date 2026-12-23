@@ -1,0 +1,12 @@
+{
+  "analysis": "Post-hoc exploratory analysis of saved outputs; no refits",
+  "bootstrap_repetitions": 50000,
+  "bootstrap_seed": 20261220,
+  "ci": "Percentile interval for equal-unit mean paired difference",
+  "units": [
+    "57 tasks",
+    "53 provisional source families"
+  ],
+  "multiplicity": "Holm within each set of three Wilcoxon comparisons",
+  "limitations": "Task exchangeability and provisional family independence are not established; intervals do not include upstream provenance uncertainty. Synthetic ranges describe five fitted models, not confidence bounds."
+}
